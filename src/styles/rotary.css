@@ -793,7 +793,8 @@ canvas.rotary-globe {
 
 @media screen and (min-width: 48rem) {
   .hero-card__actions {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 25.2rem; /* one of the old two columns */
+    justify-content: center;
     gap: 1.6rem;
   }
 }
@@ -824,21 +825,6 @@ canvas.rotary-globe {
 .hero-card__btn:focus-visible {
   background: var(--rotary-gold);
   color: var(--primary-black);
-}
-
-/* The second route is the quieter of the two: same shape, outline only, so the
-   Institute reads as the primary way in without either being hard to find. */
-.hero-card__btn--ghost {
-  background: transparent;
-  border-color: rgba(11, 37, 69, 0.45);
-  color: var(--primary-black);
-}
-
-.hero-card__btn--ghost:hover,
-.hero-card__btn--ghost:focus-visible {
-  background: var(--primary-black);
-  border-color: var(--primary-black);
-  color: var(--primary-white);
 }
 
 /* Safari and Firefox without backdrop-filter get a solid pane rather than a
@@ -1458,11 +1444,8 @@ html.header-scrolled .styles_header_container__1oB4s {
   width: 100%;
 }
 
-/* Two 1fr columns across a 1440px card make each button 700px wide. The row
-   keeps its own measure and centres instead. */
+/* The single "Register now" button: the row keeps its own measure and centres. */
 .hero-card__actions {
-  /* 52rem keeps each button at the ~184px it needs for its label on one line —
-     narrower and "Register for the Institute" breaks across two. */
   max-width: 52rem;
   margin-inline: auto;
 }

@@ -417,7 +417,7 @@ export default function SiteChrome() {
                       <div className="Container_container_grid__LWYyb css-l4y3fm">
                         <div className="css-16054k2">
                           <a
-                            href="/registration#institute"
+                            href={event.registerUrl} target="_blank" rel="noopener noreferrer"
                             onClick={() => setContactOpen(false)}
                             className="ContactMenu_contactMenuItem__fp__K css-8atqhb"
                           >
@@ -432,7 +432,7 @@ export default function SiteChrome() {
                         </div>
                         <div className="css-1rmq3ew">
                           <a
-                            href="/registration#gels-gnls"
+                            href={event.registerUrl} target="_blank" rel="noopener noreferrer"
                             onClick={() => setContactOpen(false)}
                             className="ContactMenu_contactMenuItem__fp__K css-8atqhb"
                           >

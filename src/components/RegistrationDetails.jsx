@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import gsap from 'gsap'
 import ScrollTrigger from 'gsap/ScrollTrigger'
 
-import { registration } from '../data/site'
+import { event, registration } from '../data/site'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -176,7 +176,7 @@ export default function RegistrationDetails() {
 
             <a
               className="reg-card__btn"
-              href={`/registration#${c.id}`}
+              href={event.registerUrl} target="_blank" rel="noopener noreferrer"
             >
               <span>Register now</span>
               <svg className="reg-card__arrow" viewBox="0 0 16 12" fill="none" aria-hidden="true">

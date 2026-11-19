@@ -58,7 +58,7 @@ export default function RegistrationPage() {
                 ))}
               </dl>
 
-              <span className="btn reg-page__btn">Register for {c.name}</span>
+              <a className="btn reg-page__btn" href={event.registerUrl} target="_blank" rel="noopener noreferrer">Register for {c.name}</a>
             </div>
           </article>
         ))}

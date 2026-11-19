@@ -68,7 +68,7 @@ export default function AdjunctSeminars() {
         <p className="gels-where__dates">{adjunct.dates}</p>
         <h2>Adjunct Seminars Registration</h2>
         <p className="gels-where__actions">
-          <a className="btn" href="/registration#adjunct">
+          <a className="btn" href={event.registerUrl} target="_blank" rel="noopener noreferrer">
             Click here to register
           </a>
         </p>

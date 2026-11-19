@@ -256,14 +256,8 @@ export default function HeroCard() {
           </p>
 
           <div className="hero-card__actions">
-            <a className="hero-card__btn" href="/registration#institute">
-              Register for the Institute
-            </a>
-            <a
-              className="hero-card__btn hero-card__btn--ghost"
-              href="/registration#gels-gnls"
-            >
-              Register for GELS &amp; GNLS
+            <a className="hero-card__btn" href={event.registerUrl} target="_blank" rel="noopener noreferrer">
+              Register now
             </a>
           </div>
 

@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
+import { event } from '../data/site'
 
 
 /**
@@ -59,7 +60,7 @@ function Spotlight({ title, cta, href }) {
       <div className="styles_spotlightContent__J1Yoy css-jswixd">
         <div className="css-d7m01n">
           <p className="css-135hczu">{title}</p>
-          <a href={href}>
+          <a href={href} target="_blank" rel="noopener noreferrer">
             <div className="css-ch5759">
               <Roll>
                 <p className="css-1jvnbej">{cta}</p>
@@ -234,12 +235,12 @@ export default function QuoteContact() {
               <Spotlight
                 title="Register for Rotary Institute 2027"
                 cta="Click here to register"
-                href="/registration#institute"
+                href={event.registerUrl}
               />
               <Spotlight
                 title="Register for GELS &amp; GNLS"
                 cta="Click here to register"
-                href="/registration#gels-gnls"
+                href={event.registerUrl}
               />
             </div>
           </div>

@@ -17,6 +17,8 @@ export const event = {
   gelsVenue: 'Aakash – Management Development Facility (MDF), ONGC - Goa',
   address: 'Kital, Canaguinim, Goa 403723',
   email: 'support@rotaryinstitute2027.com',
+  // Where every "Register" button goes: the separate registration site.
+  registerUrl: 'https://rotaryinstitute27-28.rizones45678.org/',
 }
 
 export const nav = [

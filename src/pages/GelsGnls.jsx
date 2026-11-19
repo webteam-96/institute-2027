@@ -88,7 +88,7 @@ export default function GelsGnls() {
         <p className="gels-where__dates">{event.preDates}</p>
         <h2>GELS &amp; GNLS Registration</h2>
         <p className="gels-where__actions">
-          <a className="btn" href="/registration#gels-gnls">
+          <a className="btn" href={event.registerUrl} target="_blank" rel="noopener noreferrer">
             Click here to register
           </a>
         </p>
