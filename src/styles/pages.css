@@ -831,6 +831,8 @@ main {
   font-size: 2.6rem;
   line-height: 1.1;
   letter-spacing: -0.02em;
+  text-align: center;
+  text-wrap: balance;
 }
 
 @media (min-width: 1200px) {
@@ -843,34 +845,59 @@ main {
   margin: -1.2rem 0 2rem;
   font-size: 1.6rem;
   opacity: 0.72;
+  text-align: center;
 }
 
+/* Centred rows: a wrapping flex row rather than a grid, so a committee of two
+   or three, or the last short line of a bigger one, sits in the middle. Each
+   person keeps the width a full row of --cols would give them. */
 .crew__grid {
+  --cols: 2;
+  --gap-x: 1.6rem;
   list-style: none;
   margin: 0;
   padding: 0;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 3.2rem 1.6rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3.2rem var(--gap-x);
+}
+
+.crew__grid > .person {
+  flex: 0 0 calc((100% - (var(--cols) - 1) * var(--gap-x)) / var(--cols));
+  min-width: 0;
+}
+
+/* The Core Team's rows: each is its own row group, spaced like the rows inside one. */
+.crew__grid + .crew__grid {
+  margin-top: 3.2rem;
 }
 
 @media (min-width: 768px) {
   .crew__grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 4rem 2.4rem;
+    --cols: 3;
+    --gap-x: 2.4rem;
+    row-gap: 4rem;
+  }
+  .crew__grid + .crew__grid {
+    margin-top: 4rem;
   }
 }
 
-/* Five to a row on a desktop, as asked; a committee of two or three keeps
-   its people at the same size as everyone else's, left-aligned. */
+/* Five to a row on a desktop, as asked; the Core Team's advisors and
+   counsellors, six of them, share one line. */
 @media (min-width: 1200px) {
   .crew__grid {
-    grid-template-columns: repeat(5, 1fr);
+    --cols: 5;
+  }
+  .crew__grid--six {
+    --cols: 6;
   }
 }
 
 .person {
   margin: 0;
+  text-align: center;
 }
 
 .person__frame {
@@ -911,6 +938,14 @@ main {
   font-weight: 500;
   line-height: 1.25;
   letter-spacing: -0.01em;
+}
+
+.person__district {
+  margin: 0.4rem 0 0;
+  font-family: 'Soehne', sans-serif;
+  font-size: 1.3rem;
+  line-height: 1.3;
+  color: rgba(11, 37, 69, 0.65);
 }
 
 /* --------------------------------------------------------------------------
@@ -1074,26 +1109,6 @@ main {
 
 .about-facets p {
   margin: 0;
-}
-
-/* A sign-off, so it is set like one. */
-.about-coda {
-  padding: 6.4rem var(--page-x);
-  background: var(--primary-yellow-light);
-  text-align: center;
-}
-
-.about-coda h2 {
-  margin: 0 0 1.6rem;
-  font-family: 'ABCArizonaMix', Georgia, serif;
-  font-weight: 300;
-  font-size: 3.2rem;
-  line-height: 1.15;
-}
-
-.about-coda p {
-  margin: 0 auto;
-  max-width: 58ch;
 }
 
 /* --------------------------------------------------------------------------
@@ -1394,4 +1409,299 @@ main {
 
 .gels-where p:last-child {
   margin-bottom: 0;
+}
+
+/* Small text, raised. At 1440 wide 1rem is only 7.5px, so labels set at
+   1.1–1.3rem came out at 8–10px. max() keeps each one's designed size where
+   that is already bigger (wide screens) and gives it a readable floor
+   everywhere else: 13px for labels, 14px for the slightly larger lines.
+   The html prefix lets these win over the rules they lift. */
+html .crumbs ol,
+html .css-vopclq,
+html .css-s47lln,
+html .css-dzqf7j,
+html .css-abnjoa,
+html .css-1h2oj20,
+html .hero-card__btn,
+html .hero-card__scroll,
+html .reg__eyebrow,
+html .reg__more,
+html .reg-card__btn,
+html .reg-card__dates,
+html .sched-tab__dates,
+html .section .sched__dates,
+html .section__label,
+html .day__weekday,
+html .gels-day__weekday,
+html .gels-where__dates,
+html .trf-card__date,
+html .trf-card__weekday,
+html .hotel__facts dt,
+html .trf-card__fees dt,
+html .hotel__price dt,
+html .hotel__price small,
+html .hotel__link,
+html .facts dt,
+html .hall__kicker,
+html .hall__tag,
+html .reg-page__dates,
+html .reg-page__ratehead dt,
+html .reg-page__ratehead dd,
+html .reg-page__rates dd,
+html .slot__time,
+html .css-f2ndax {
+  font-size: max(1.2rem, 13px);
+}
+
+html .hotel__price dt {
+  font-size: max(1.1rem, 13px);
+}
+
+html .hall__tag,
+html .reg-card__btn,
+html .reg-page__rates dd {
+  font-size: max(1.3rem, 13px);
+}
+
+html .btn,
+html .register-panel__cta {
+  font-size: max(1.4rem, 14px);
+}
+
+html .reg-card__expands,
+html .hotel__facts dd,
+html .trf-card__fees dd {
+  font-size: max(1.6rem, 14px);
+}
+
+@media (min-width: 1200px) {
+  html .site-nav a {
+    font-size: max(1.5rem, 14px);
+  }
+
+  html .slot__time {
+    font-size: max(1.4rem, 14px);
+  }
+
+  /* the bigger times need a wider column, or "12.30 pm – 6.30 pm" breaks
+     before its last "pm" */
+  html .slot {
+    grid-template-columns: max(18rem, 200px) 1fr;
+  }
+
+  html .css-f2ndax {
+    font-size: max(1.4rem, 14px);
+  }
+}
+
+/* The hero card's dates and venue, raised further as asked. */
+html .hero-card__dates {
+  font-size: max(1.6rem, 17px);
+}
+
+html .hero-card__venue {
+  font-size: max(2rem, 20px);
+}
+
+@media (min-width: 1200px) {
+  html .hero-card__venue {
+    font-size: max(2.2rem, 20px);
+  }
+}
+
+html .hero-card__btn {
+  font-size: max(1.6rem, 16px);
+}
+
+/* "Click here to register" at that size is wider than the old fixed column,
+   so the column follows the label (never narrower than before) and the
+   label stays on one line */
+@media (min-width: 768px) {
+  html .hero-card__actions {
+    grid-template-columns: auto;
+  }
+
+  html .hero-card__btn {
+    min-width: 25.2rem;
+    padding-inline: 3.2rem;
+    white-space: nowrap;
+  }
+}
+
+/* The fee table on the three registration cards on the home page */
+html .reg-card__feehead {
+  font-size: max(1.2rem, 14px);
+}
+
+html .reg-card__fees dt {
+  font-size: max(1.8rem, 18px);
+}
+
+html .reg-card__fees dd {
+  font-size: max(1.6rem, 16px);
+}
+
+/* Designations under the portraits in the home page's committee strip */
+html .committee__role {
+  font-size: max(1.4rem, 15px);
+}
+
+/* The three paragraphs under Organising Excellence, Who Should Attend? and
+   Learn, Connect, and Lead on the About page */
+html .about-facets p {
+  font-size: max(1.8rem, 16px);
+}
+
+/* GELS & GNLS schedule: the session times and topics */
+html .gels-day__time,
+html .slot__time {
+  font-size: max(1.6rem, 16px);
+}
+
+html .gels-day__name {
+  font-size: max(2rem, 19px);
+}
+
+/* the same times and topics elsewhere: the Schedule page and the Adjunct
+   Seminars page (their topics are already bigger on desktop, so only the
+   floor moves), and the TRF Events times */
+html .slot__name {
+  font-size: max(2.4rem, 19px);
+}
+
+@media (min-width: 1200px) {
+  html .slot__name {
+    font-size: max(2.8rem, 19px);
+  }
+
+  html .slot__time {
+    font-size: max(1.6rem, 16px);
+  }
+
+  html .slot {
+    grid-template-columns: max(18rem, 230px) 1fr;
+  }
+}
+
+html .adjunct-day__name {
+  font-size: max(2.2rem, 19px);
+}
+
+@media (min-width: 1200px) {
+  html .adjunct-day__name {
+    font-size: max(2.8rem, 19px);
+  }
+}
+
+html .trf-card__time {
+  font-size: max(2rem, 18px);
+}
+
+/* the rates table on the Registration page, sized like the home page cards */
+html .reg-page__ratehead dt,
+html .reg-page__ratehead dd {
+  font-size: max(1.2rem, 14px);
+}
+
+html .reg-page__rates dt {
+  font-size: max(1.8rem, 18px);
+}
+
+html .reg-page__rates dd {
+  font-size: max(1.6rem, 16px);
+}
+
+/* GELS & GNLS: the dates, venue, address and cost list beside the title */
+html .gels-intro__facts dt,
+html .facts dt,
+html .hotel__facts dt,
+html .trf-card__fees dt {
+  font-size: max(1.4rem, 15px);
+}
+
+html .gels-intro__facts dd,
+html .facts dd,
+html .trf-card__fees dd {
+  font-size: max(2rem, 18px);
+  text-wrap: balance;   /* a wrapped venue splits evenly, not "…ONGC - / Goa" */
+}
+
+/* Hotels: the distance column is narrow, so one size down, and a wrapped
+   value splits evenly ("11 km" is held together in the data) */
+html .hotel__facts dd {
+  font-size: max(1.6rem, 16px);
+  text-wrap: balance;
+}
+
+/* Adjunct Seminars: the cost under each seminar, like the GELS cost rows */
+html .adjunct-day__fee {
+  font-size: max(1.8rem, 18px);
+}
+
+html .adjunct-day__fee span {
+  font-size: max(1.2rem, 15px);
+}
+
+/* Committee page. Each committee's heading sits between two gold rules that
+   fade out towards the edges, in place of the plain grey line above it; the
+   people under it get bigger designations, names and districts. */
+html .crew__title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+  margin: 0 0 3.2rem;
+  padding-top: 4rem;
+  border-top: 0;
+  color: var(--rotary-blue, #17458f);
+  font-size: max(2.6rem, 24px);
+}
+
+html .crew__title::before,
+html .crew__title::after {
+  content: '';
+  flex: 1 1 0;
+  min-width: 2.4rem;
+  max-width: 24rem;
+  height: 2px;
+  background: linear-gradient(to right, rgba(247, 168, 27, 0), var(--rotary-gold, #f7a81b));
+}
+
+html .crew__title::after {
+  background: linear-gradient(to left, rgba(247, 168, 27, 0), var(--rotary-gold, #f7a81b));
+}
+
+@media (min-width: 1200px) {
+  html .crew__title {
+    gap: 2.4rem;
+    font-size: max(3.2rem, 30px);
+  }
+}
+
+html .person__role {
+  font-size: max(1.2rem, 14px);
+  text-wrap: balance;
+}
+
+html .person__name {
+  font-size: max(1.8rem, 17px);
+  overflow-wrap: break-word;   /* one long name on the narrowest phones */
+}
+
+html .person__district {
+  font-size: max(1.4rem, 14px);
+}
+
+/* Header logo: breathing room above and below, so the mark no longer touches
+   the top and bottom edges of the white bar. The figure is the bar's height
+   and its inner box is height:100%, so padding shrinks the mark inside it. */
+html.header-scrolled [class*="styles_logo"] {
+  box-sizing: border-box;
+  padding-block: max(0.8rem, 6px);
+}
+
+@media screen and (min-width: 75rem) {
+  html.header-scrolled [class*="styles_logo"] {
+    padding-block: max(1rem, 8px);
+  }
 }

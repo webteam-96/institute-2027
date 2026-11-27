@@ -13,6 +13,14 @@
 import HeroCard from '../components/HeroCard'
 import { event } from '../data/site'
 
+// The venue slider: the convention centre, then the seminar venue, then the
+// dining hall. Names and photographs match the Venue page.
+const VENUE_SLIDES = [
+  { name: event.venue, photo: '/media/venue-slide-01.jpg', alt: 'The Prithvi Convention Centre at ONGC Goa' },
+  { name: event.seminarVenue, photo: '/media/venue-aakash.jpg', alt: 'The Aakash management development facility, with its white angled columns and red roof' },
+  { name: 'Vayu', photo: '/media/venue-vayu.jpg', alt: 'The Vayu hall, with its orange patterned facade' },
+]
+
 export default function HomeMarkup() {
   return (
     <>
@@ -76,13 +84,17 @@ export default function HomeMarkup() {
         </div>
         <div className="css-1ndbw87">
           <div className="styles_content__T0TRn css-1vc0j9z">
+            {/* The three venues on the ONGC campus, one slide each. The first is
+                shown at load; the others start hidden and the slider in
+                useHomeMotion wipes between them (it only runs with 2+ slides). */}
             <div className="css-v905pd">
-              <div className="css-16oy8lz">
+              {VENUE_SLIDES.map((v, i) => (
+              <div className="css-16oy8lz" key={v.photo} style={i ? { visibility: 'hidden' } : undefined}>
                 <div className="css-14ba2z6">
                   <div className="css-18tlmaw">
                     <div className="image-placeholder ImagePlaceholder_imagePlaceholder__UW5XD css-pf0bo6">
-                      <img alt="" loading="eager" width="32" height="32" decoding="async" data-nimg="1" className="" style={{ color: 'transparent' }} src="/media/venue-slide-01.jpg" />
-                      <img alt="The Prithvi Convention Centre at ONGC Goa" width="1920" height="1080" decoding="async" data-nimg="1" className="ImagePlaceholder_imagePlaceholder__original__CpPiD" style={{ color: 'transparent' }} sizes="100vw" src="/media/venue-slide-01.jpg" />
+                      <img alt="" loading="eager" width="32" height="32" decoding="async" data-nimg="1" className="" style={{ color: 'transparent' }} src={v.photo} />
+                      <img alt={v.alt} width="1920" height="1080" decoding="async" data-nimg="1" className="ImagePlaceholder_imagePlaceholder__original__CpPiD" style={{ color: 'transparent' }} sizes="100vw" src={v.photo} />
                     </div>
                   </div>
                 </div>
@@ -95,7 +107,7 @@ export default function HomeMarkup() {
                         <div className="css-gu32ue">
                           <div className="css-1gpgow9">
                             <h3 className="css-zwnf0y">
-                              {event.venue}
+                              {v.name}
                             </h3>
                           </div>
                         </div>
@@ -104,6 +116,7 @@ export default function HomeMarkup() {
                   </div>
                 </div>
               </div>
+              ))}
             </div>
             <div className="slider-highlight css-1c86153">
               <h3 className="css-1csbsx5">

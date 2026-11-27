@@ -4,12 +4,10 @@ import { event } from '../data/site'
 const HALLS = [
   {
     id: 'vayu',
-    kicker: 'Exhibition hall',
-    name: 'Vayu \u2013 Exhibition Hall',
+    name: 'Vayu',
     photo: '/media/venue-vayu.jpg',
-    alt: 'The Vayu exhibition hall, with its orange patterned facade',
-    text:
-      'A 7,200 sq m air-conditioned, column-free exhibition floor whose flexible layout adapts to booth grids, brand environments, large installations and industry showcases.',
+    alt: 'The Vayu hall, with its orange patterned facade',
+    text: 'A 7,200 sq m air-conditioned hall for meals.',
   },
   {
     id: 'aakash',
@@ -17,7 +15,7 @@ const HALLS = [
     name: 'Aakash \u2013 Management Development Facility (MDF)',
     photo: '/media/venue-aakash.jpg',
     alt: 'The Aakash management development facility, with its white angled columns and red roof',
-    tag: 'Venue for GELS & GNLS',
+    tag: 'Venue for the seminars',
     text:
       'Formal learning environments and collaborative discussion spaces in one facility, suited to programmes that need a main session, smaller working groups, leadership engagement and dining to run in parallel.',
   },
@@ -86,8 +84,8 @@ export default function Venue() {
           describes them (ubcc.in, the venue's own site): the photographs and
           the words are theirs. The two sit side by side, each the way the
           homepage shows a programme: photograph on top, name and description
-          under it. Aakash carries the tag that matters most: it is where GELS
-          and GNLS are held. */}
+          under it. Aakash carries the tag that matters most: it is where the seminars
+          (GELS & GNLS and the Pre-Institute seminars) are held. */}
       <section className="halls">
         <h2 className="halls__title">The halls</h2>
         <ul className="halls__list">
@@ -98,7 +96,7 @@ export default function Venue() {
                 {h.tag ? <figcaption className="hall__tag">{h.tag}</figcaption> : null}
               </figure>
               <div className="hall__body">
-                <p className="hall__kicker">{h.kicker}</p>
+                {h.kicker ? <p className="hall__kicker">{h.kicker}</p> : null}
                 <h3 className="hall__name">{h.name}</h3>
                 <p className="hall__text">{h.text}</p>
               </div>

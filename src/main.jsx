@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
 
 import App from './App'
+import SiteGate from './components/SiteGate'
 
 /* Stylesheet order matters and is fixed here rather than left to the module
    graph. The captured build's own stylesheets come first; home-extracted.css is
@@ -22,7 +23,9 @@ import './styles/pages.css'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
-      <App />
+      <SiteGate>
+        <App />
+      </SiteGate>
     </BrowserRouter>
   </StrictMode>
 )

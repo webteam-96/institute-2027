@@ -257,7 +257,7 @@ export default function HeroCard() {
 
           <div className="hero-card__actions">
             <a className="hero-card__btn" href={event.registerUrl} target="_blank" rel="noopener noreferrer">
-              Register now
+              Click here to register
             </a>
           </div>
 

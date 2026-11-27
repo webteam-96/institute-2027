@@ -66,14 +66,6 @@ export default function About() {
           </p>
         </article>
       </div>
-
-      <section className="about-coda">
-        <h2>Stay Tuned for Updates</h2>
-        <p>
-          More will be posted here as it is confirmed &mdash; the programme, the rates and
-          how to register. We hope to see you in Goa in November 2027.
-        </p>
-      </section>
     </>
   )
 }

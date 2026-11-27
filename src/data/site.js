@@ -12,9 +12,9 @@ export const event = {
   dates: '26 · 27 · 28 November 2027',
   preDates: '23 – 25 November 2027',
   venue: 'Prithvi Convention Centre ONGC - Goa',
-  // The governors' seminars are held in the campus's management development
-  // facility rather than the convention hall (see /venue).
-  gelsVenue: 'Aakash – Management Development Facility (MDF), ONGC - Goa',
+  // The seminars (GELS & GNLS and the Pre-Institute seminars) are held in the
+  // campus's management development facility, not the convention hall (see /venue).
+  seminarVenue: 'Aakash – Management Development Facility (MDF), ONGC - Goa',
   address: 'Kital, Canaguinim, Goa 403723',
   email: 'support@rotaryinstitute2027.com',
   // Where every "Register" button goes: the separate registration site.
@@ -66,8 +66,7 @@ export const programme = [
         day: '26',
         weekday: 'Friday',
         slots: [
-          { time: '12.30 pm – 2.00 pm', name: 'Inaugural lunch' },
-          { time: '2.30 pm – 6.30 pm', name: 'Inaugural and plenary session' },
+          { time: '12.30 pm – 6.30 pm', name: 'Inaugural and plenary session' },
           { time: '7.00 pm – 11.00 pm', name: 'Dinner and entertainment' },
         ],
       },
@@ -75,14 +74,14 @@ export const programme = [
         day: '27',
         weekday: 'Saturday',
         slots: [
-          { time: '9.00 am – 5.30 pm', name: 'Plenary session' },
-          { time: '7.00 pm – 10.30 pm', name: 'Dinner and entertainment' },
+          { time: '9.30 am – 5.00 pm', name: 'Plenary session' },
+          { time: '7.00 pm – 10.00 pm', name: 'Dinner and entertainment' },
         ],
       },
       {
         day: '28',
         weekday: 'Sunday',
-        slots: [{ time: '9.00 am – 1.30 pm', name: 'Plenary session and valedictory' }],
+        slots: [{ time: '9.30 am – 1.00 pm', name: 'Plenary session and valedictory' }],
       },
     ],
   },
@@ -97,19 +96,18 @@ export const programme = [
         day: '23',
         weekday: 'Tuesday',
         slots: [
-          { time: '12.30 pm – 1.30 pm', name: 'Registration and lunch' },
+          { time: '12.30 pm – 2.00 pm', name: 'Registration and lunch' },
           { time: '3.00 pm – 6.00 pm', name: 'GELS and GNLS opening session, with partners' },
           { time: '5.00 pm – 7.00 pm', name: 'Partners’ programme' },
-          { time: '7.00 pm – 10.00 pm', name: 'Fellowship, drinks and dinner' },
+          { time: '7.00 pm – 10.00 pm', name: 'Fellowship and dinner' },
         ],
       },
       {
         day: '24',
         weekday: 'Wednesday',
         slots: [
-          { time: '7.00 am – 8.30 am', name: 'Breakfast for governors-elect, governors-nominee and partners' },
-          { time: '9.30 am – 5.00 pm', name: 'Learning seminars, with a parallel partners’ track' },
-          { time: '7.30 pm – 10.00 pm', name: 'Informal fellowship dinner with entertainment' },
+          { time: '9.30 am – 5.00 pm', name: 'Learning seminars' },
+          { time: '7.30 pm – 10.00 pm', name: 'Fellowship dinner with entertainment' },
         ],
       },
       {
@@ -208,7 +206,7 @@ export const trfEvents = [
     day: '25',
     weekday: 'Thursday',
     date: '25 November 2027',
-    time: '7.00 pm onwards',
+    time: '6.00 pm – 9.30 pm',
     fees: [['Delegate', '₹5,500 + 18% GST'], ['Spouse', '₹4,250 + 18% GST']],
   },
   {
@@ -217,7 +215,7 @@ export const trfEvents = [
     day: '26',
     weekday: 'Friday',
     date: '26 November 2027',
-    time: '10.00 am – 2.00 pm',
+    time: '10.00 am – 1.00 pm',
     fees: [['Delegate', '₹4,250 + 18% GST'], ['Spouse', '₹3,500 + 18% GST']],
   },
 ]
@@ -305,12 +303,12 @@ export const hotels = [
     address: 'IPSEM-ONGC Training Institute, Canaguinim, Kital, Goa 403703',
     distance: '0 km',
     map: 'https://maps.app.goo.gl/q3oYdSYuhghbV1rr9',
-    rates: [['Cost', '₹19,000']],
+    rates: [['Cost', '₹11,000']],
   },
 ]
 
 /** Shared by the beach hotels — see the note above. */
 export const hotelDistance = {
-  road: 'about 11 km by road',
+  road: 'about 11 km by road',
   drive: 'roughly 25 minutes',
 }

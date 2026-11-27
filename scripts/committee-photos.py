@@ -62,7 +62,7 @@ FOUND = {
     'Raghavendran Chella Krishnan': DG + 'Chella-Raghavendran.jpg',
     'Tina Antoney Kunnumkal': DG + 'Tina Antoney.jpeg',
     'Er. J. Dhinesh Babu': DG + 'Er-Dhinesh-Babu.jpg',
-    'Devendran D': DG + 'D-Devendaran.jpg',
+    'Devendaran D': DG + 'D-Devendaran.jpg',
     'Binod Koirala': DG + 'Binod Koirala.jpg',
     'Gaurish Dhond': DISHA + 'Gaurish-Dhound.png',
     'Subba Rao Ravuri': D3020 + 'dist3020directorydata/PDG Subbarao.jpeg',
@@ -138,7 +138,7 @@ LOCAL.update({
     'Nagendra B L Prasad': ('https://skytopbuilders.com/assets/images/team/bl_nagendra_prasad.JPEG', None),
     'Nigam Chaudhari': ('https://rotarynewsonline.org/wp-content/uploads/2025/08/Nigam-Chaudhari-3055-912x1024.jpg', None),
     'Amardeep Singh Bunet': ('https://rotarynewsonline.org/wp-content/uploads/2026/02/Amar-Singh-Bunet-2-1024x832.jpg', (134, 0, 890, 832)),
-    'Thansen': (DL + '752524893_17909600343443342_8990104047960177018_n.jpg', (312, 335, 768, 837)),   # a poster; the box is his photograph in it
+    'Padi Thansen': (DL + '752524893_17909600343443342_8990104047960177018_n.jpg', (312, 335, 768, 837)),   # a poster; the box is his photograph in it
     'Uday Pilani': (DL + 'Uday Pilani.jpeg', (100, 0, 390, 319)),
     'Major Deepak Mehta': ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlqitoWRsxJmFi8ddp2GghfHzOj278_nePpy0qUepUvw&s=10', None),
     'Neerav Nimesh Agrawal': ('https://rotarynewsonline.org/wp-content/uploads/2024/09/Neerav-Agarwal.jpg', (137, 0, 864, 800)),
@@ -159,6 +159,11 @@ LOCAL.update({
     'Nitin Kumar Agarwal': (DL + '499538816_10238058442185255_7878537680347897046_n.jpg', (597, 0, 1536, 1033)),
     'Prakash N Karanth': (DL + '229791255_2981565545496437_515859889304746751_n.jpg', (74, 30, 788, 814)),
     'Rajen Vidhyarthi': ('https://rizones45678.org/API/Documents/directory/22082023030540PM.png', (220, 49, 1344, 1285)),
+    'Maruska Dias': ('https://rizones45678.org/API/Documents/directory/07092023111442AM.png', None),   # sent by the committee
+    'Rajpal Singh': ('https://rotarynewsonline.org/wp-content/uploads/2025/01/rajpal-singh2.jpg', None),   # sent by the committee; refuses scripts, so cached
+    # sent by the committee as a Facebook link that expires; the photo-cache copy is the original
+    'Hari Lakshmi Ratan': (CACHE + '/hari-lakshmi-ratan.jpg', (0, 40, 666, 773)),
+    "Coney D'Cruz": ('https://rizones45678.org/API/Documents/directory/IMG_928908042026083602PM.jpeg', (21, 150, 921, 1140)),   # sent by the committee
     'Dr. Ashutosh Agrawal': ('https://rotaryclubofvaranasinorth.com/wp-content/uploads/2025/06/4.jpg', (105, 0, 948, 927)),
     'Anil Parmar': ('https://rotarynewsonline.org/wp-content/uploads/2022/12/Anil-Parmar.jpg', (137, 0, 864, 800)),
     'Sudhir Lature': (DL + 'Sudheer V Lature.png', (116, 0, 531, 457)),

@@ -37,7 +37,7 @@ export default function AdjunctSeminars() {
           </div>
           <div>
             <dt>Venue</dt>
-            <dd>{event.venue}</dd>
+            <dd>{event.seminarVenue}</dd>
           </div>
           <div>
             <dt>Address</dt>

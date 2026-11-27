@@ -44,7 +44,7 @@ export default function GelsGnls() {
           </div>
           <div>
             <dt>Venue</dt>
-            <dd>{event.gelsVenue}</dd>
+            <dd>{event.seminarVenue}</dd>
           </div>
           <div>
             <dt>Address</dt>
@@ -63,7 +63,7 @@ export default function GelsGnls() {
           enough to see at once, and each day's sessions are what a delegate is
           actually here to read. */}
       <section className="gels-days">
-        <h2>The three days</h2>
+        <h2>Schedule</h2>
         <ol className="gels-days__grid">
           {gels.days.map((d) => (
             <li className="gels-day" key={d.day}>

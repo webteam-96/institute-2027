@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 
+import BackToTop from './BackToTop'
 import CustomCursor from './CustomCursor'
 import PageEffect from './PageEffect'
 import QuoteContact from './QuoteContact'
@@ -56,6 +57,8 @@ export default function Layout({ children }) {
       <QuoteContact />
 
       <SiteFooter />
+
+      <BackToTop />
 
       <PageEffect />
       <CustomCursor />
