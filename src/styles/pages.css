@@ -852,7 +852,7 @@ main {
    or three, or the last short line of a bigger one, sits in the middle. Each
    person keeps the width a full row of --cols would give them. */
 .crew__grid {
-  --cols: 2;
+  --cols: 1;   /* one card to a row on a phone, as asked */
   --gap-x: 1.6rem;
   list-style: none;
   margin: 0;
@@ -866,6 +866,13 @@ main {
 .crew__grid > .person {
   flex: 0 0 calc((100% - (var(--cols) - 1) * var(--gap-x)) / var(--cols));
   min-width: 0;
+  max-width: min(32rem, 360px);   /* a single phone card would otherwise fill the screen */
+}
+
+@media (min-width: 768px) {
+  .crew__grid > .person {
+    max-width: none;
+  }
 }
 
 /* The Core Team's rows: each is its own row group, spaced like the rows inside one. */
