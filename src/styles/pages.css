@@ -884,14 +884,17 @@ main {
   }
 }
 
-/* Five to a row on a desktop, as asked; the Core Team's advisors and
-   counsellors, six of them, share one line. */
+/* Five to a row on a desktop, as asked. The Core Team's six advisors and
+   counsellors go three to a line, the same card size as everyone else: the
+   row is narrowed by one card's width (plus a gap) on each side, so a fourth
+   card cannot fit and wraps. Below 1200 the grid is already three across. */
 @media (min-width: 1200px) {
   .crew__grid {
     --cols: 5;
   }
-  .crew__grid--six {
-    --cols: 6;
+  .crew__grid--three {
+    --cols: 3;
+    padding-inline: calc((100% + var(--gap-x)) / 5);
   }
 }
 

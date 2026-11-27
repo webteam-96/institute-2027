@@ -64,8 +64,8 @@ export default function Committee() {
           {c.note ? <p className="crew__note">{c.note}</p> : null}
           {(c.rows || [c.members]).map((row, i) => (
             // The Core Team's second row, the six advisors and counsellors,
-            // stays on one line on a desktop.
-            <ul className={'crew__grid' + (c.title === 'Core Team' && i === 1 ? ' crew__grid--six' : '')} key={i}>
+            // goes three to a line.
+            <ul className={'crew__grid' + (c.title === 'Core Team' && i === 1 ? ' crew__grid--three' : '')} key={i}>
               {row.map((m, j) => (
                 <Person m={m} key={j} />
               ))}
