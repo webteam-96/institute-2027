@@ -75,7 +75,7 @@ FULL = {
 # sections kept in the data source but not shown on the page
 HIDE = {'Facilitators for GELS/GNLS'}
 # (committee as headed in the sheet, member) the committee asked to take off
-REMOVE = {('Aides', 'Shriram Duvvuri'), ('F&B Committee', 'Kishore Rathi')}
+REMOVE = {('Aides', 'Shriram Duvvuri'), ('F&B Committee', 'Kishore Rathi'), ('Sergeant-at-Arms', 'Ghanshayam Kansal'), ('Resources & Sponsorships', 'Manjit Singh Arora'), ('Printing & Publications', 'Rahul Shrivastava')}
 SPELL = {'Mannjoo Phadke': 'Manjoo Phadke', 'R B S Mani': 'Subramani Ramanujam', 'Sandeep Chouhan': 'Sandeep Chauhan', "Coney D'cruz": "Coney D'Cruz"}
 
 def fill(cell):

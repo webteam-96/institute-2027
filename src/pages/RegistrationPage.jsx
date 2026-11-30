@@ -69,7 +69,7 @@ export default function RegistrationPage() {
         <dl className="facts">
           <div>
             <dt>Venue</dt>
-            <dd>{event.venue}</dd>
+            <dd>{event.seminarVenue}</dd>
           </div>
           <div>
             <dt>Address</dt>

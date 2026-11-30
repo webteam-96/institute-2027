@@ -1715,3 +1715,34 @@ html.header-scrolled [class*="styles_logo"] {
     padding-block: max(1rem, 8px);
   }
 }
+
+/* Hotels: on desktop, "Go to Map" sits below the driving time, in the facts
+   column, as it already does on tablet and phone. */
+@media screen and (min-width: 75rem) {
+  html .hotel {
+    grid-template-columns: clamp(280px, 26vw, 420px) 1.5fr 1fr;
+    grid-template-rows: auto 1fr;
+    row-gap: 2.4rem;
+  }
+  html .hotel__photo { grid-row: 1 / span 2; }
+  html .hotel__head { grid-column: 2; grid-row: 1 / span 2; }
+  html .hotel__facts { grid-column: 3; grid-row: 1; }
+  html .hotel__link { grid-column: 3; grid-row: 2; }
+}
+
+/* Hotels: a restriction on who may book (e.g. Caravela, senior leaders only). */
+html .hotel__note {
+  display: inline-block;
+  margin: 1.6rem 0 0;
+  padding: 0.8rem 1.4rem;
+  border: 1px solid var(--rotary-gold, #f7a81b);
+  border-radius: 999px;
+  background: rgba(247, 168, 27, 0.12);
+  color: var(--rotary-blue, #17458f);
+  font-family: var(--font-soehne);
+  font-size: max(1.3rem, 13px);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.3;
+}

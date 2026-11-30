@@ -158,7 +158,7 @@ export const committeePhotos = {
   "R V N Kannan": "/media/committee/people/r-v-n-kannan.jpg",
   "Raghavendran Chella Krishnan": "/media/committee/people/raghavendran-chella-krishnan.jpg",
   "Rahul Shrivastava": "/media/committee/people/rahul-shrivastava.jpg",
-  "Raj Khalap": "/media/committee/people/raj-khalap.jpg",
+  "Raaj Xete Khalap": "/media/committee/people/raj-khalap.jpg",
   "Raja Saboo": "/media/committee/people/raja-saboo.jpg",
   "Rajan Gandotra": "/media/committee/people/rajan-gandotra.jpg",
   "Rajani Mukerji": "/media/committee/people/rajani-mukerji.jpg",

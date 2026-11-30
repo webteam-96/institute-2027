@@ -94,7 +94,6 @@ export const committees = [
         { role: 'Sergeant-at-Arms', name: 'Prakash N Karanth', district: '3181' },
         { role: 'Sergeant-at-Arms', name: 'Rajarama B. Bhat', district: '3182' },
         { role: 'Sergeant-at-Arms', name: 'Aruni Malalasekera', district: '3220' },
-        { role: 'Sergeant-at-Arms', name: 'Ghanshayam Kansal', district: '3090' },
         { role: 'Sergeant-at-Arms', name: 'Padi Thansen', district: '3150' },
         { role: 'Sergeant-at-Arms', name: 'Rajit Menon', district: '3141' },
       ],
@@ -256,7 +255,7 @@ export const committees = [
     title: 'Logistics & Transportation',
     members: [
       { role: 'Chair', name: 'Ajay Menon', district: '3171' },
-      { role: 'Co-Chair', name: 'Raj Khalap', district: '3171' },
+      { role: 'Co-Chair', name: 'Raaj Xete Khalap', district: '3171' },
     ],
   },
   {
@@ -292,7 +291,6 @@ export const committees = [
     title: 'Printing & Publications',
     members: [
       { role: 'Chair', name: 'H R Ananth', district: '3192' },
-      { role: 'Co-Chair', name: 'Rahul Shrivastava', district: '3053' },
     ],
   },
   {
@@ -317,7 +315,6 @@ export const committees = [
       { role: 'Chair', name: 'Dr Krishnendu Gupta', district: '3291' },
       { role: 'Co-Chair', name: 'Sangram Patil', district: '3171' },
       { role: 'Co-Chair', name: 'Uday Pilani', district: '3150' },
-      { role: 'Co-Chair', name: 'Manjit Singh Arora', district: '3261' },
       { role: 'Co-Chair', name: 'Arun Bagadia', district: '3056' },
       { role: 'Co-Chair', name: 'Harsh Makol', district: '3142' },
     ],

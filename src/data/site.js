@@ -67,7 +67,7 @@ export const programme = [
         weekday: 'Friday',
         slots: [
           { time: '12.30 pm – 6.30 pm', name: 'Inaugural and plenary session' },
-          { time: '7.00 pm – 11.00 pm', name: 'Dinner and entertainment' },
+          { time: '7.00 pm – 10.00 pm', name: 'Dinner and entertainment' },
         ],
       },
       {
@@ -97,8 +97,8 @@ export const programme = [
         weekday: 'Tuesday',
         slots: [
           { time: '12.30 pm – 2.00 pm', name: 'Registration and lunch' },
-          { time: '3.00 pm – 6.00 pm', name: 'GELS and GNLS opening session, with partners' },
-          { time: '5.00 pm – 7.00 pm', name: 'Partners’ programme' },
+          { time: '3.00 pm – 6.00 pm', name: 'GELS and GNLS opening session with partners' },
+          { time: '5.00 pm – 7.00 pm', name: 'Partner’s programme' },
           { time: '7.00 pm – 10.00 pm', name: 'Fellowship and dinner' },
         ],
       },
@@ -304,6 +304,21 @@ export const hotels = [
     distance: '0 km',
     map: 'https://maps.app.goo.gl/q3oYdSYuhghbV1rr9',
     rates: [['Cost', '₹11,000']],
+  },
+  {
+    id: 'caravela',
+    photos: [
+      { src: '/media/hotels/caravela-main.jpg', alt: 'Caravela Beach Resort seen from the air, its red-roofed wings around the pool' },
+      { src: '/media/hotels/caravela-room.jpg', alt: 'A guest room at Caravela Beach Resort with a balcony onto the palms' },
+      { src: '/media/hotels/caravela-view.jpg', alt: 'The pool at Caravela Beach Resort, umbrellas and loungers under the palms' },
+      { src: '/media/hotels/caravela-amenity.jpg', alt: 'The arched, open-sided restaurant at Caravela Beach Resort' },
+    ],
+    name: 'Caravela Beach Resort',
+    address: 'Varca Beach, Fatrade, Goa 403717',
+    distance: 'about 16.2 km by road',
+    drive: 'roughly 34 minutes',
+    note: 'Only for senior leaders & patrons',
+    map: 'https://maps.app.goo.gl/VqBjT5Kz4Doi1zgC8',
   },
 ]
 

@@ -270,7 +270,7 @@ LOCAL.update({k: (RIZ + v, b) for k, (v, b) in {
     'Ravi Shankar': ('/Documents/directory/P._RAVISHANKAR28032024034332PM.jpeg', None),
     'K Gopinath': ('/Documents/directory/28062021085156AM.png', None),
     'Ajay Menon': ('/Documents/directory/0e30aeb4-32c1-4594-b048-71a95b8e535809042026075747PM.jpeg', None),
-    'Raj Khalap': ('/Documents/directory/1bdcfc8e-fcba-4db6-9631-f7ca19b657c006072025011959PM.jpeg', None),
+    'Raaj Xete Khalap': ('/Documents/directory/1bdcfc8e-fcba-4db6-9631-f7ca19b657c006072025011959PM.jpeg', None),
     'Mohan Palesha': ('/Documents/directory/707112019032455PM.bmp', None),
     'Vipul Patel': ('/Documents/directory/WhatsApp_Image_2026-03-06_at_13.57.27_(1)06032026035356PM.jpeg', (0, 30, 320, 382)),
     'Prafull Sharma': ('/Documents/directory/2008112019021615PM.bmp', None),

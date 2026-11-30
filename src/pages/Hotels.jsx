@@ -50,6 +50,7 @@ export default function Hotels() {
               <div className="hotel__head">
                 <h2 className="hotel__name">{h.name}</h2>
                 {h.address && <p className="hotel__address">{h.address}</p>}
+                {h.note && <p className="hotel__note">{h.note}</p>}
                 {h.rates && (
                   <div className="hotel__offer">
                     <dl className="hotel__price">
@@ -72,10 +73,10 @@ export default function Hotels() {
                   <dt>Distance to venue</dt>
                   <dd>{h.distance || hotelDistance.road}</dd>
                 </div>
-                {!h.distance && (
+                {(h.drive || !h.distance) && (
                   <div>
                     <dt>Driving time</dt>
-                    <dd>{hotelDistance.drive}</dd>
+                    <dd>{h.drive || hotelDistance.drive}</dd>
                   </div>
                 )}
               </dl>
